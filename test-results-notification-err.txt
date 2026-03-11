@@ -1,0 +1,17 @@
+PASS tests/notification.test.js
+  Notification Service Tests
+    Idempotency Tests
+      √ should check if event is already processed (3 ms)
+      √ should mark event as processed
+      √ should not process already processed events
+    Event Processing Tests
+      √ should handle OrderCreated event (1 ms)
+      √ should handle InventoryUpdated event
+      √ should handle OrderFailed event
+
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        0.889 s, estimated 2 s
+Ran all test suites.
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

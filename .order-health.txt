@@ -1,0 +1,1 @@
+﻿{"status":"healthy","service":"order-service","timestamp":"2026-03-09T17:48:14.967Z"}
